@@ -3,15 +3,15 @@ module github.com/Mishka-Squat/box2d-go/box2d
 go 1.26
 
 require (
-	github.com/BrownNPC/wasm-ffi-go v1.2.0
-	github.com/Mishka-Squat/gamemath v0.1.0
-	github.com/Mishka-Squat/goex v0.1.0
-	github.com/ebitengine/purego v0.10.0
-	golang.org/x/exp v0.0.0-20260410095643-746e56fc9e2f
-	golang.org/x/sys v0.43.0
+	github.com/Mishka-Squat/gamemath v0.1.1
+	github.com/stretchr/testify v1.11.1
 )
 
 require (
-	github.com/chewxy/math32 v1.11.1 // indirect
-	go.yaml.in/yaml/v4 v4.0.0-rc.4 // indirect
+	github.com/Mishka-Squat/goex v0.1.1 // indirect
+	github.com/chewxy/math32 v1.11.2 // indirect
+	github.com/davecgh/go-spew v1.1.1 // indirect
+	github.com/pmezard/go-difflib v1.0.0 // indirect
+	golang.org/x/exp v0.0.0-20260727155853-b88d891fe743 // indirect
+	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
