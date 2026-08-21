@@ -1,6 +1,6 @@
 module github.com/Mishka-Squat/box2d-go/box2d
 
-go 1.26
+go 1.27
 
 require (
 	github.com/Mishka-Squat/gamemath v0.1.1
