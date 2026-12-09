@@ -9,9 +9,9 @@ import "C"
 import (
 	"unsafe"
 
-	"github.com/Mishka-Squat/gamemath/aabb2"
-	"github.com/Mishka-Squat/gamemath/transform2"
-	"github.com/Mishka-Squat/gamemath/vector2"
+	"gamemath/aabb2"
+	"gamemath/transform2"
+	"gamemath/vector2"
 )
 
 type Vec2 = vector2.Float32

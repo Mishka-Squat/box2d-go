@@ -13,8 +13,8 @@ import (
 	"runtime/cgo"
 	"unsafe"
 
-	"github.com/Mishka-Squat/gamemath/aabb2"
-	"github.com/Mishka-Squat/gamemath/vector2"
+	"gamemath/aabb2"
+	"gamemath/vector2"
 )
 
 // World id references a world instance. This should be treated as an opaque handle.
